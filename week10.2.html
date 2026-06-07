@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<style>
+    ul{
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+    }
+    .main{
+        width: 150px;
+        height: 50px;
+        background-color: rgb(169, 14, 143);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        cursor: pointer;
+    }
+    .menu{
+        position: absolute;
+        top: 100%;
+        display: none;
+    }
+    .menu li{
+        width: 150px;
+        height: 50px;
+        background-color: rgb(228, 49, 26);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .main:hover .menu{
+        display: block;
+    }
+    .main:hover{
+        background-color: rgb(18, 58, 187);
+    }
+</style>
+<body>
+    <ul>
+        <li class="main">food Menu
+            
+            <ul class="menu">
+                <li><a href="https://youtube.com">youtube</a></li>
+                <li>Hot Dog Chese</li>
+                <li>pizza</li>
+            </ul>
+        </li>
+        <li class="main">food Menu
+            
+            <ul class="menu">
+                <li><a href="https://youtube.com">youtube</a></li>
+                <li>Hot Dog Chese</li>
+                <li>pizza</li>
+            </ul>
+        </li>
+    </ul>
+    
+</body>
+</html>
